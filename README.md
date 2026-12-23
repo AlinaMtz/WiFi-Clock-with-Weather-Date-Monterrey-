@@ -44,3 +44,7 @@ Install these from the Arduino IDE *Library Manager*:
    ```cpp
    const char* ssid = "YOUR_WIFI_SSID";
    const char* password = "YOUR_WIFI_PASSWORD";
+
+## Optional
+For more precise weather data in your area, update the coordinates in
+const String weatherPath = "/v1/forecast?latitude=25.6866&longitude=-100.3161&current_weather=true";
